@@ -10,7 +10,7 @@ int main(){
      vector<vector<double>> a(n, vector<double> (n));
     vector<double> b(n);
 
-    //input a
+    //input A
     cout << "enter the elements of matrix A: \n";
     for(int i=0; i<n; i++){
         for(int j=0;j<n; j++){
